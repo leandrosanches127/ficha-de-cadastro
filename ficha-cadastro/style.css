@@ -2,7 +2,9 @@ body {
    margin: 0;
    padding: 0;
    background-color: #efefef;
+   font-family: Arial, Helvetica, sans-serif;
 }
+
 
 .topo {
     display: flex;
@@ -26,43 +28,61 @@ body {
     flex: 1;
 }
 
-
 .cadastro-topo {
     flex: 4;
 
-}
-.cadastro-topo{
-    padding-right: 200px;
-}
+}   
 
 .documentos-necessarios {
     display: flex;
     width: 1000px;
     margin: auto;
-    background-color: #FFDEAD;
+    background-color: #FEF8E8;
     padding: 25px;
     margin-top: 30px;
     border-radius: 10px;
+    border-width: 5px;
+    border-color: #F8DEC0;
+    border: 2px solid #d4621160;
+    flex-direction: column;
+    border-left: 13px solid #db620bc2;
 }
 
-.imagem-documentos {
+.documentos-necessarios h2{
+    margin-left: 224px;
+}
+
+.colunas {
+    display: flex;
+}
+
+.image-doc {
     flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
-
-
 }
-.imagem-documentos img{
-    width: 70px;
-}
-
 
 .dados-left {
     flex: 2;
 }
+
 .dados-right {
     flex: 2;
+}
+
+.dados-left h1 {
+    font-size: 17px;
+    color: #d46211;
+}
+
+.documentos-necessarios img {
+    width: 90px;
+}
+
+.documentos-necessarios h2 {
+    font-size: 21px;
+    color: #d46211;
 }
 
 .dados-pessoais {
@@ -71,9 +91,15 @@ body {
     margin: auto;
     padding: 25px;
     background-color: #fff;
-    border: 1px solid #ccc;
+    border-radius: 10px;
     margin-top: 30px;
     flex-direction: column;
+    height: 500px;
+}
+
+.dados-pessoais h2 {
+    font-size: 21px;
+    color: #032B63;
 }
 
 .informacao-funcionario {
@@ -83,23 +109,25 @@ body {
 }
 
 .informacao-funcionario p {
-    background-color: #ccc;
-    line-height: 2;
-    padding-left: 2px 8px 2px 8px;
-    font-size: 10px;
-    border-radius: 4px;
-
+    background-color: #EDF0F5;
+    line-height: 3;
+    border-radius: 12px;
+    border-width: 12px;
+    border-color: #898b8d;
+    border: 2px solid #898b8d;
+    padding: 2px 8px 2px 8px;
+    font-size: 12px;
 }
 
-.pequena {
+.pequeno {
     flex: 1;
-     display: flex;
+    display: flex;
     flex-direction: column;
 }
 
-.media {
+.medio {
     flex: 2;
-     display: flex;
+    display: flex;
     flex-direction: column;
 }
 
@@ -111,11 +139,11 @@ body {
 
 .extra {
     flex: 6;
-     display: flex;
+    display: flex;
     flex-direction: column;
 }
 
-.linha{
+.linha {
     display: flex;
     width: 950px;
     gap: 20px;
